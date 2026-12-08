@@ -1,0 +1,1 @@
+# Refinador de Ideias
